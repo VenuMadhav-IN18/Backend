@@ -1,0 +1,1 @@
+mongodb+srv://venumadhavjidugu_db_user:StrongPass123!@cluster0.spxdw20.mongodb.net/ecommerce
