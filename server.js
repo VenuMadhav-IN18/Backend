@@ -9,13 +9,18 @@ const app = express();
 // ✅ Middleware
 app.use(express.json());
 
+import cors from "cors";
+
 app.use(cors({
   origin: [
     "http://localhost:5173",
-    "https://uni-cart-frontend.vercel.app"
+    "https://uni-cart-frontend.vercel.app",
+    "https://uni-cart-frontend-git-main-venumadhav-in18s-projects.vercel.app"
   ],
+  methods: ["GET", "POST", "PUT", "DELETE"],
   credentials: true
 }));
+
 
 // Serve static files (optional – images)
 app.use(express.static("./"));
