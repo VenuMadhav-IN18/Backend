@@ -1,0 +1,202 @@
+[
+  {
+    "name": "Aurora Leather Executive Wallet",
+    "price": 2499,
+    "category": "Accessories",
+    "img": "/assets/products/wallet.jpg",
+    "rating": 4.7,
+    "stock": 40,
+    "featured": true,
+    "description": "Handcrafted from full-grain genuine leather, this executive wallet offers timeless elegance, RFID protection, and superior durability for modern professionals."
+  },
+  {
+    "name": "Obsidian Smart Fitness Watch",
+    "price": 8999,
+    "category": "Electronics",
+    "img": "/assets/products/smartwatch.jpg",
+    "rating": 4.6,
+    "stock": 25,
+    "featured": true,
+    "description": "A premium smart fitness watch featuring heart-rate tracking, AMOLED display, 7-day battery life, and seamless smartphone connectivity."
+  },
+  {
+    "name": "Velour Noise-Canceling Headphones",
+    "price": 12999,
+    "category": "Electronics",
+    "img": "/assets/products/headphones.jpg",
+    "rating": 4.8,
+    "stock": 20,
+    "featured": true,
+    "description": "Experience studio-grade sound with active noise cancellation, ultra-soft ear cushions, and immersive audio engineered for audiophiles."
+  },
+  {
+    "name": "Monarch Stainless Steel Water Bottle",
+    "price": 1799,
+    "category": "Lifestyle",
+    "img": "/assets/products/bottle.jpg",
+    "rating": 4.5,
+    "stock": 60,
+    "featured": false,
+    "description": "Crafted from food-grade stainless steel, this insulated bottle keeps beverages hot or cold for hours with a sleek, minimalist design."
+  },
+  {
+    "name": "Luxe Comfort Memory Foam Pillow",
+    "price": 3999,
+    "category": "Home",
+    "img": "/assets/products/pillow.jpg",
+    "rating": 4.7,
+    "stock": 35,
+    "featured": true,
+    "description": "Ergonomically designed memory foam pillow that adapts to your sleep posture, ensuring optimal neck support and restful sleep."
+  },
+  {
+    "name": "Eclipse Mechanical Keyboard",
+    "price": 10999,
+    "category": "Electronics",
+    "img": "/assets/products/keyboard.jpg",
+    "rating": 4.8,
+    "stock": 15,
+    "featured": true,
+    "description": "A premium mechanical keyboard with tactile switches, RGB backlighting, aluminum frame, and unmatched typing precision."
+  },
+  {
+    "name": "Aristo Ceramic Coffee Mug Set",
+    "price": 2599,
+    "category": "Home",
+    "img": "/assets/products/mug.jpg",
+    "rating": 4.4,
+    "stock": 50,
+    "featured": false,
+    "description": "Elegant ceramic mugs with heat-retaining glaze, perfect for elevating your daily coffee or tea experience."
+  },
+  {
+    "name": "Prestige Office Backpack",
+    "price": 6499,
+    "category": "Bags",
+    "img": "/assets/products/backpack.jpg",
+    "rating": 4.6,
+    "stock": 30,
+    "featured": true,
+    "description": "A water-resistant premium backpack with laptop protection, smart compartments, and a refined professional aesthetic."
+  },
+  {
+    "name": "Nova Wireless Charging Pad",
+    "price": 2999,
+    "category": "Electronics",
+    "img": "/assets/products/charger.jpg",
+    "rating": 4.5,
+    "stock": 45,
+    "featured": false,
+    "description": "Fast wireless charging with intelligent power delivery and a slim, modern design that complements any workspace."
+  },
+  {
+    "name": "Imperial Scent Luxury Perfume",
+    "price": 15999,
+    "category": "Fragrance",
+    "img": "/assets/products/perfume.jpg",
+    "rating": 4.9,
+    "stock": 10,
+    "featured": true,
+    "description": "A long-lasting luxury fragrance crafted with rare essential oils, delivering a bold, sophisticated, and unforgettable aroma."
+  },
+  {
+    "name": "Zenith Ergonomic Office Chair",
+    "price": 22999,
+    "category": "Furniture",
+    "img": "/assets/products/chair.jpg",
+    "rating": 4.7,
+    "stock": 12,
+    "featured": true,
+    "description": "Designed for extended comfort, this ergonomic chair offers lumbar support, breathable mesh, and premium build quality."
+  },
+  {
+    "name": "Elite Running Shoes",
+    "price": 9999,
+    "category": "Footwear",
+    "img": "/assets/products/shoes.jpg",
+    "rating": 4.6,
+    "stock": 28,
+    "featured": false,
+    "description": "High-performance running shoes with responsive cushioning, lightweight design, and superior grip for all terrains."
+  },
+  {
+    "name": "Signature Cotton Polo Shirt",
+    "price": 3499,
+    "category": "Fashion",
+    "img": "/assets/products/polo.jpg",
+    "rating": 4.5,
+    "stock": 70,
+    "featured": false,
+    "description": "Premium breathable cotton polo shirt with a tailored fit, designed for both casual and smart-casual occasions."
+  },
+  {
+    "name": "Auric Table Lamp",
+    "price": 4599,
+    "category": "Home Decor",
+    "img": "/assets/products/lamp.jpg",
+    "rating": 4.4,
+    "stock": 22,
+    "featured": false,
+    "description": "Modern table lamp with warm ambient lighting, energy-efficient LEDs, and an elegant metallic finish."
+  },
+  {
+    "name": "Prime Gaming Mouse",
+    "price": 5499,
+    "category": "Electronics",
+    "img": "/assets/products/mouse.jpg",
+    "rating": 4.7,
+    "stock": 35,
+    "featured": true,
+    "description": "Precision gaming mouse with adjustable DPI, ergonomic grip, and ultra-fast response for competitive performance."
+  },
+  {
+    "name": "Regal Wooden Desk Organizer",
+    "price": 2799,
+    "category": "Office",
+    "img": "/assets/products/organizer.jpg",
+    "rating": 4.3,
+    "stock": 40,
+    "featured": false,
+    "description": "Hand-finished wooden desk organizer that enhances productivity while adding a touch of sophistication to your workspace."
+  },
+  {
+    "name": "Crystal Clear Bluetooth Speaker",
+    "price": 7499,
+    "category": "Electronics",
+    "img": "/assets/products/speaker.jpg",
+    "rating": 4.6,
+    "stock": 18,
+    "featured": true,
+    "description": "Portable premium Bluetooth speaker delivering deep bass, crisp sound, and long-lasting battery performance."
+  },
+  {
+    "name": "Opulence Silk Bed Sheets",
+    "price": 18999,
+    "category": "Home",
+    "img": "/assets/products/bedsheet.jpg",
+    "rating": 4.8,
+    "stock": 8,
+    "featured": true,
+    "description": "Luxuriously soft silk bed sheets designed to provide unmatched comfort, temperature regulation, and elegance."
+  },
+  {
+    "name": "Voyager Hard-Shell Travel Suitcase",
+    "price": 15999,
+    "category": "Travel",
+    "img": "/assets/products/suitcase.jpg",
+    "rating": 4.7,
+    "stock": 14,
+    "featured": true,
+    "description": "Durable hard-shell suitcase with 360-degree wheels, TSA lock, and spacious compartments for stress-free travel."
+  },
+  {
+    "name": "Heritage Analog Wrist Watch",
+    "price": 19999,
+    "category": "Watches",
+    "img": "/assets/products/watch.jpg",
+    "rating": 4.9,
+    "stock": 6,
+    "featured": true,
+    "description": "A timeless analog wrist watch crafted with precision engineering, sapphire glass, and an elegant leather strap."
+  }
+]

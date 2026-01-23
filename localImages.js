@@ -1,6 +1,6 @@
 export const localImages = [
-  "/src/assets/product1-1.jpg",
-  "/src/assets/product1-2.jpg",
+  ".\src\assets\wallet.jpg",
+  "/src/assets/fitness watch.webp",
   "/src/assets/product1-3.jpg",
   "/src/assets/product1-4.jpg",
   "/src/assets/product1-5.jpg",
